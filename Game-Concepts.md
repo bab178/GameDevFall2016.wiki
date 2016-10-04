@@ -1,10 +1,10 @@
 # Thematic Overview
-* futuristic
+* Futuristic
 * RPG
-* laser-swords
-* dragons
-* 2-D pixels art
-* real-time combat styled : top-down
+* Laser-Swords
+* Dragons
+* 2-D Pixel Art
+* Real-Time Combat Style : Top-Down
 
 | Utopia        | Apocalypse |
 | --- | --- |
